@@ -75,6 +75,3 @@ dotnet publish src/Island.App -c Release -r win-x64 -o publish
 dotnet publish src/Island.Setup -c Release -r win-x64 -o setup -p:PayloadDir=publish
 dotnet publish extensions/vpn/Island.Extension.Vpn -c Release -r win-x64 -p:SelfContained=false -o ready
 ```
-
-Исходники, документация (`docs/`) и README проекта — в репозитории
-[build2-Win_Island-pre-realese-1.0](https://github.com/FTF-creator/build2-Win_Island-pre-realese-1.0).
